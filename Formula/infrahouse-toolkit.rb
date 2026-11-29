@@ -1,8 +1,8 @@
 class InfrahouseToolkit < Formula
   desc "Command-line tools for InfraHouse infrastructure"
   homepage "https://github.com/infrahouse/infrahouse-toolkit"
-  url "https://github.com/infrahouse/infrahouse-toolkit/releases/download/v2.69.0/infrahouse-toolkit-2.69.0-macos-arm64.tar.gz"
-  sha256 "c29d458f443d095fcb7ce7cbb43a822827217a88672240e92bea4bf2d0bb2ccd"
+  url "https://github.com/infrahouse/infrahouse-toolkit/releases/download/v2.70.0/infrahouse-toolkit-2.70.0-macos-arm64.tar.gz"
+  sha256 "aa18155a1ffc8c5fccd90e598652588ef932843582835dc34599b75a593cd3ef"
   license "Apache-2.0"
 
   depends_on arch: :arm64
